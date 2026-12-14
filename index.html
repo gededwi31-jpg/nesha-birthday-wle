@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe5ef">
+<title>Untuk Nesha Ikan 🐟</title>
+<style>
+:root{--pink:#f7a9c4;--deep:#c94f82;--ink:#70465b;--cream:#fff8fb;--rose:#ffe5ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:linear-gradient(145deg,#fff8fb,#ffe4ef 55%,#fff2f7);overflow-x:hidden}
+button,input{font:inherit}
+button{cursor:pointer}
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.heart{position:absolute;bottom:-40px;animation:floatUp linear forwards;opacity:.75}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:34px 18px;position:relative}
+.glow{position:absolute;width:280px;height:280px;border-radius:50%;background:#ffc3d9;filter:blur(70px);opacity:.55;animation:pulse 4s infinite alternate}
+@keyframes pulse{to{transform:scale(1.25);opacity:.8}}
+.hero-inner{position:relative;max-width:760px;z-index:1}
+.kicker{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#b66a89}
+h1{font-size:clamp(46px,9vw,88px);line-height:.98;margin:18px 0;color:#c94f82;font-weight:normal}
+.hero p{font-size:clamp(17px,3vw,21px);line-height:1.7;margin:18px auto;max-width:540px}
+.fish{font-size:40px;display:inline-block;animation:wiggle 2s ease-in-out infinite}
+@keyframes wiggle{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.btn{border:0;border-radius:999px;padding:14px 24px;background:#cf5d8c;color:white;box-shadow:0 9px 22px #cf5d8c33;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 26px #cf5d8c55}
+.btn.secondary{background:#fff;color:#bd5480;border:1px solid #f2bfd1;box-shadow:none}
+section{padding:72px 18px}
+.wrap{max-width:900px;margin:auto}
+.section-title{text-align:center;font-size:clamp(30px,5vw,44px);font-weight:normal;color:#c94f82;margin:0 0 12px}
+.sub{text-align:center;font:14px Arial,sans-serif;color:#a7778c;margin:0 auto 32px;line-height:1.6}
+.card{background:#ffffffc9;border:1px solid #fff;box-shadow:0 18px 55px #a64c7020;border-radius:26px;padding:clamp(22px,5vw,42px)}
+.letter{font-size:18px;line-height:1.95;white-space:pre-line}
+.signature{font-style:italic;color:#c94f82;font-size:23px;margin-top:20px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}
+.photo{aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#ffd8e6,#fff5f9);display:grid;place-items:center;position:relative;border:2px dashed #e9a8c1;box-shadow:0 8px 22px #a64c7020}
+.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo span{font:13px Arial,sans-serif;color:#a66b83;text-align:center;padding:16px}
+.upload-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:22px 0}
+input[type=file]{max-width:100%;font:13px Arial,sans-serif;color:#8f6276}
+.surprise{margin-top:26px;text-align:center}
+.hidden{display:none!important}
+.reveal{animation:pop .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(20px) scale(.97)}to{opacity:1;transform:none}}
+.end{text-align:center;padding:85px 18px 100px}
+.end .big{font-size:clamp(36px,7vw,65px);color:#c94f82}
+footer{text-align:center;padding:20px;font:12px Arial,sans-serif;color:#ad8294}
+.music-panel{position:fixed;right:14px;bottom:14px;z-index:10;background:#fffdfdE8;border:1px solid #f5c8d8;border-radius:18px;padding:10px 13px;box-shadow:0 8px 25px #88415a20;display:flex;align-items:center;gap:9px;font:12px Arial,sans-serif}
+.music-panel button{border:0;background:#f8d5e2;color:#a3446b;border-radius:50%;width:34px;height:34px}
+.note{font:12px Arial,sans-serif;color:#a7778c;line-height:1.6}
+.sparkle{display:inline-block;animation:twinkle 1.6s infinite alternate}
+@keyframes twinkle{to{opacity:.35;transform:scale(.8)}}
+@media(max-width:480px){.music-panel{right:8px;bottom:8px}.music-label{display:none}}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+<header class="hero">
+  <div class="glow"></div>
+  <div class="hero-inner">
+    <div class="kicker">a little birthday surprise</div>
+    <div class="fish">🐟</div>
+    <h1>Happy Birthday,<br>Nesha!</h1>
+    <p>Untuk nesha ikan kesayangan. Hari ini, semua hal manis di dunia rasanya ingin ikut merayakan kamu. 🩷</p>
+    <button class="btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Buka surat kecil ini ♡</button>
+    <p class="note"><span class="sparkle">✦</span> dibuat dengan penuh rasa sayang <span class="sparkle">✦</span></p>
+  </div>
+</header>
+
+<section id="letter">
+  <div class="wrap">
+    <h2 class="section-title">A letter for you</h2>
+    <p class="sub">Ada sedikit pesan yang ingin disampaikan hari ini.</p>
+    <div class="card">
+      <div class="letter">Selamat ulang tahun, sayang.
+
+Dari pertama kali kita pacaran, aku selalu merasa sangat bersyukur dan bahagia bisa punya kamu di hidupku dan perasaan itu nggak pernah berkurang sampai hari ini.
+
+Terima kasih sayang sudah jadi tempat pulang paling nyaman. Semoga di usia baru ini, banyak hal baik yang datang ke kamu, Amin🩵
+
+Jujur, sampai sekarang aku masih sering nggak nyangka kalau akhirnya aku bisa memiliki seseorang seperti kamu. Dari sekian banyak hal yang terjadi dalam hidupku, bisa bertemu dan menjalani hari-hari bersama kamu adalah salah satu hal terbaik yang pernah aku punya.
+
+Aku nggak tahu ke depannya akan ada berapa banyak cerita yang kita lewati, tapi aku berharap kita masih bisa terus bersama, melewati hari-hari baik maupun hari-hari sulit. Aku ingin terus mengenal kamu, menciptakan banyak kenangan baru, dan merayakan lebih banyak ulang tahun kamu di tahun-tahun berikutnya.
+
+I love you, more than words can say. ♡</div>
+      <div class="signature">With love, always ♡</div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2 class="section-title">Our little memories</h2>
+    <p class="sub">Masukkan foto kalian sendiri. Foto hanya ditampilkan di browser perangkat yang sedang membuka file ini sampai kamu unggah websitenya dengan foto yang sudah disiapkan.</p>
+    <div class="gallery" id="galleryGrid">
+      <div class="photo" id="slot0"><img src="photos/photo1.jpg" alt="Kenangan 1" onerror="this.remove()"><span>Foto kenangan 1<br>♡</span></div>
+      <div class="photo" id="slot1"><img src="photos/photo2.jpg" alt="Kenangan 2" onerror="this.remove()"><span>Foto kenangan 2<br>♡</span></div>
+      <div class="photo" id="slot2"><img src="photos/photo3.jpg" alt="Kenangan 3" onerror="this.remove()"><span>Foto kenangan 3<br>♡</span></div>
+      <div class="photo" id="slot3"><img src="photos/photo4.jpg" alt="Kenangan 4" onerror="this.remove()"><span>Foto kenangan 4<br>♡</span></div>
+      <div class="photo" id="slot4"><img src="photos/photo5.jpg" alt="Kenangan 5" onerror="this.remove()"><span>Foto kenangan 5<br>♡</span></div>
+      <div class="photo" id="slot5"><img src="photos/photo6.jpg" alt="Kenangan 6" onerror="this.remove()"><span>Foto kenangan 6<br>♡</span></div>
+      <div class="photo" id="slot6"><img src="photos/photo7.jpg" alt="Kenangan 7" onerror="this.remove()"><span>Foto kenangan 7<br>♡</span></div>
+      <div class="photo" id="slot7"><img src="photos/photo8.jpg" alt="Kenangan 8" onerror="this.remove()"><span>Foto kenangan 8<br>♡</span></div>
+      <div class="photo" id="slot8"><img src="photos/photo9.jpg" alt="Kenangan 9" onerror="this.remove()"><span>Foto kenangan 9<br>♡</span></div>
+      <div class="photo" id="slot9"><img src="photos/photo10.jpg" alt="Kenangan 10" onerror="this.remove()"><span>Foto kenangan 10<br>♡</span></div>
+      <div class="photo" id="slot10"><img src="photos/photo11.jpg" alt="Kenangan 11" onerror="this.remove()"><span>Foto kenangan 11<br>♡</span></div>
+      <div class="photo" id="slot11"><img src="photos/photo12.jpg" alt="Kenangan 12" onerror="this.remove()"><span>Foto kenangan 12<br>♡</span></div>
+    </div>
+    <div class="upload-row">
+      <label class="btn secondary">Pilih sampai 12 foto <input id="photos" type="file" accept="image/*" multiple hidden></label>
+    </div>
+    <p class="note" style="text-align:center">Untuk preview, pilih foto dari perangkat. Agar foto tampil online untuk Nesha, upload foto ke folder <b>photos</b> dengan nama photo1.jpg sampai photo12.jpg.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="section-title">One more little surprise</h2>
+    <p class="sub">Tekan tombolnya untuk membuka kejutan kecil ✨</p>
+    <div class="card" style="text-align:center">
+      <div style="font-size:48px;margin-bottom:14px">🎂</div>
+      <button class="btn" id="surpriseBtn">Tap untuk kejutan ♡</button>
+      <div class="surprise hidden" id="surprise">
+        <div style="font-size:42px;margin:18px">💐 🧸 💗</div>
+        <h3 style="font-size:27px;font-weight:normal;color:#c94f82">You deserve all the happiness.</h3>
+        <p style="line-height:1.8">Semoga satu per satu impianmu menemukan jalannya. Terus jadi Nesha yang selalu punya cara sendiri untuk membuat dunia terasa lebih hangat. 🩷</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="end">
+  <div class="big">Happy birthday, Nesha! 🐟</div>
+  <p>May your new chapter be as lovely as you are.</p>
+  <div style="font-size:30px">♡ ♡ ♡</div>
+</div>
+<footer>made with love · for Nesha</footer>
+
+<div class="music-panel">
+  <button id="musicBtn" aria-label="Putar atau jeda musik">▶</button>
+  <span class="music-label" id="musicStatus">Pilih musik kamu</span>
+  <input id="musicFile" type="file" accept="audio/*" hidden>
+  <button class="secondary" style="width:auto;height:auto;border-radius:20px;padding:8px 10px" onclick="document.getElementById('musicFile').click()">♫ Pilih</button>
+</div>
+<audio id="audio" loop></audio>
+
+<script>
+const hearts = document.getElementById('hearts');
+function makeHeart(){
+  const el=document.createElement('div'); el.className='heart';
+  el.textContent=['♡','♥','✧','💕'][Math.floor(Math.random()*4)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=(14+Math.random()*22)+'px';
+  el.style.animationDuration=(7+Math.random()*7)+'s';
+  hearts.appendChild(el); setTimeout(()=>el.remove(),14500);
+}
+setInterval(makeHeart,650);
+
+document.getElementById('surpriseBtn').addEventListener('click',()=>{
+  const box=document.getElementById('surprise');
+  box.classList.toggle('hidden');
+  if(!box.classList.contains('hidden')){
+    box.classList.remove('reveal'); void box.offsetWidth; box.classList.add('reveal');
+    for(let i=0;i<24;i++) setTimeout(makeHeart,i*55);
+    document.getElementById('surpriseBtn').textContent='Kejutannya sudah terbuka ♡';
+  }
+});
+
+document.getElementById('photos').addEventListener('change',e=>{
+  [...e.target.files].slice(0,12).forEach((file,i)=>{
+    const url=URL.createObjectURL(file), slot=document.getElementById('slot'+i);
+    slot.innerHTML=''; const img=document.createElement('img'); img.src=url; img.alt='Foto kenangan '+(i+1); slot.appendChild(img);
+  });
+});
+
+const audio=document.getElementById('audio'), musicBtn=document.getElementById('musicBtn'), musicStatus=document.getElementById('musicStatus');
+document.getElementById('musicFile').addEventListener('change',e=>{
+  const file=e.target.files[0]; if(!file)return;
+  audio.src=URL.createObjectURL(file); musicStatus.textContent=file.name;
+  audio.play().then(()=>musicBtn.textContent='Ⅱ').catch(()=>musicStatus.textContent='Tekan ▶ untuk memutar');
+});
+musicBtn.addEventListener('click',()=>{
+  if(!audio.src){document.getElementById('musicFile').click();return;}
+  if(audio.paused){audio.play();musicBtn.textContent='Ⅱ';}else{audio.pause();musicBtn.textContent='▶';}
+});
+</script>
+</body>
+</html>
