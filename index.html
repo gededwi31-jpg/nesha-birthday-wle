@@ -185,6 +185,12 @@ musicBtn.addEventListener('click',()=>{
   if(!audio.src){document.getElementById('musicFile').click();return;}
   if(audio.paused){audio.play();musicBtn.textContent='Ⅱ';}else{audio.pause();musicBtn.textContent='▶';}
 });
+document.addEventListener('click', function startOnce() {
+  if (audio && audio.paused) {
+    audio.play().then(() => { musicBtn.textContent = 'Ⅱ'; }).catch(() => {});
+  }
+  document.removeEventListener('click', startOnce);
+});
 </script>
 </body>
 </html>
