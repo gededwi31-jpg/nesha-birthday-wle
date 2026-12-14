@@ -169,13 +169,7 @@ document.getElementById('photos').addEventListener('change',e=>{
 });
 
 const audio=document.getElementById('audio'), musicBtn=document.getElementById('musicBtn'), musicStatus=document.getElementById('musicStatus');
-document.getElementById('musicFile').addEventListener('change',e=>{
-  const file=e.target.files[0]; if(!file)return;
-  audio.src=URL.createObjectURL(file); musicStatus.textContent=file.name;
-  audio.play().then(()=>musicBtn.textContent='Ⅱ').catch(()=>musicStatus.textContent='Tekan ▶ untuk memutar');
-});
 musicBtn.addEventListener('click',()=>{
-  if(!audio.src){document.getElementById('musicFile').click();return;}
   if(audio.paused){audio.play();musicBtn.textContent='Ⅱ';}else{audio.pause();musicBtn.textContent='▶';}
 });
 document.addEventListener('click', function startOnce() {
